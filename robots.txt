@@ -7,4 +7,4 @@ Disallow: /css/
 Disallow: /img/
 Disallow: /js/
 
-Sitemap: https://yake.tk/sitemap.xml
+Sitemap: https://yake.eu.org/sitemap.xml
